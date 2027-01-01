@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/pranavpatil0087/LeetCode/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/pranavpatil0087/LeetCode/tree/master/0016-3sum-closest) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/pranavpatil0087/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/pranavpatil0087/LeetCode/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/pranavpatil0087/LeetCode/tree/master/0075-sort-colors) |
 | [0392-is-subsequence](https://github.com/pranavpatil0087/LeetCode/tree/master/0392-is-subsequence) |
@@ -55,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/pranavpatil0087/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/pranavpatil0087/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
