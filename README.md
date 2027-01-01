@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/pranavpatil0087/LeetCode/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/pranavpatil0087/LeetCode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/pranavpatil0087/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/pranavpatil0087/LeetCode/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/pranavpatil0087/LeetCode/tree/master/0075-sort-colors) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/pranavpatil0087/LeetCode/tree/master/0011-container-with-most-water) |
+| [0016-3sum-closest](https://github.com/pranavpatil0087/LeetCode/tree/master/0016-3sum-closest) |
 | [0027-remove-element](https://github.com/pranavpatil0087/LeetCode/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/pranavpatil0087/LeetCode/tree/master/0075-sort-colors) |
 | [0392-is-subsequence](https://github.com/pranavpatil0087/LeetCode/tree/master/0392-is-subsequence) |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/pranavpatil0087/LeetCode/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/pranavpatil0087/LeetCode/tree/master/0075-sort-colors) |
 ## Binary Search
 |  |
